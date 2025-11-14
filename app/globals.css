@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f0d0b;
+  --text: #e9e2d8;
+  --muted: #bda998;
+}
+
+html, body, #__next { height: 100%; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.container-safe {
+  @apply max-w-5xl mx-auto px-4;
+}
+
+.card {
+  @apply bg-primary-900/40 border border-primary-800/40 shadow-soft rounded-xl;
+}

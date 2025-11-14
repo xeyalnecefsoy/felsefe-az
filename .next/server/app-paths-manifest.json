@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/meqaleler/page": "app/meqaleler/page.js",
+  "/meqaleler/[slug]/page": "app/meqaleler/[slug]/page.js",
+  "/haqqinda/page": "app/haqqinda/page.js",
+  "/axtaris/page": "app/axtaris/page.js"
+}
